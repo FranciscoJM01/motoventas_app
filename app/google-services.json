@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "444955940227",
+    "project_id": "motoventas-4414a",
+    "storage_bucket": "motoventas-4414a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:444955940227:android:e23c1eb68ba3d4a5e652b6",
+        "android_client_info": {
+          "package_name": "com.example.motoventas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUv0Glj6LTC-_XZsKBa1iqiIXMktwe1G4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
